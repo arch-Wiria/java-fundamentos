@@ -1,10 +1,13 @@
-package fundamentos;
+package io.github.archwiria.fundamentos.repository.cliente;
 
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.Optional;
 import java.util.UUID;
+
+import io.github.archwiria.fundamentos.domain.cliente.Cliente;
+import io.github.archwiria.fundamentos.domain.cliente.Email;
 
 public class RepositorioClientesEmMemoria implements RepositorioClientes {
 

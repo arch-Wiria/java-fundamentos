@@ -1,4 +1,4 @@
-package fundamentos;
+package io.github.archwiria.fundamentos.domain.pedido;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertSame;
@@ -10,6 +10,9 @@ import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.ValueSource;
+
+import io.github.archwiria.fundamentos.domain.pedido.ItemPedido;
+import io.github.archwiria.fundamentos.domain.produto.Produto;
 
 class ItemPedidoTest {
 

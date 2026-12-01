@@ -1,4 +1,4 @@
-package fundamentos;
+package io.github.archwiria.fundamentos.domain.produto;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertNull;
@@ -11,6 +11,9 @@ import java.util.Optional;
 
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
+
+import io.github.archwiria.fundamentos.domain.produto.CatalogoProdutos;
+import io.github.archwiria.fundamentos.domain.produto.Produto;
 
 class CatalogoProdutosTest {
 

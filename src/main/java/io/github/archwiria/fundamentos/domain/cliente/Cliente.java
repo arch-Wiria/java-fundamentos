@@ -1,4 +1,4 @@
-package fundamentos;
+package io.github.archwiria.fundamentos.domain.cliente;
 
 import java.util.UUID;
 

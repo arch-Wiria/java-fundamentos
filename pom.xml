@@ -61,7 +61,7 @@
 						</goals>
 						<configuration>
 							<excludes>
-								<exclude>fundamentos/Main.class</exclude>
+								<exclude>io/github/archwiria/fundamentos/app/Main*</exclude>
 							</excludes>
 						</configuration>
 					</execution>
@@ -74,7 +74,8 @@
 						</goals>
 						<configuration>
 							<excludes>
-								<exclude>fundamentos/Main.class</exclude>
+								<exclude>
+									io/github/archwiria/fundamentos/app/Main*</exclude>
 							</excludes>
 
 							<rules>

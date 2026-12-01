@@ -1,6 +1,8 @@
-package fundamentos;
+package io.github.archwiria.fundamentos.domain.pedido;
 
 import java.math.BigDecimal;
+
+import io.github.archwiria.fundamentos.domain.produto.Produto;
 
 public class ItemPedido {
 
