@@ -1,4 +1,4 @@
-package fundamentos;
+package io.github.archwiria.fundamentos.domain.produto;
 
 public class EstoqueInsuficienteException extends IllegalStateException {
 

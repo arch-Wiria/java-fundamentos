@@ -1,4 +1,4 @@
-package fundamentos;
+package io.github.archwiria.fundamentos.repository.cliente;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertSame;
@@ -10,6 +10,10 @@ import java.util.Optional;
 
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
+
+import io.github.archwiria.fundamentos.domain.cliente.Cliente;
+import io.github.archwiria.fundamentos.repository.cliente.RepositorioClientes;
+import io.github.archwiria.fundamentos.repository.cliente.RepositorioClientesEmMemoria;
 
 class RepositorioClientesEmMemoriaTest {
 

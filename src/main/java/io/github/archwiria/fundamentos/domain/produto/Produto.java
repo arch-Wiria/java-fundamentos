@@ -1,4 +1,4 @@
-package fundamentos;
+package io.github.archwiria.fundamentos.domain.produto;
 
 import java.math.BigDecimal;
 import java.util.UUID;

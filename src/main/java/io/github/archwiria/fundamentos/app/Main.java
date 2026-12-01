@@ -1,7 +1,12 @@
-package fundamentos;
+package io.github.archwiria.fundamentos.app;
 
 import java.math.BigDecimal;
 import java.util.Optional;
+
+import io.github.archwiria.fundamentos.domain.cliente.Cliente;
+import io.github.archwiria.fundamentos.domain.pedido.Pedido;
+import io.github.archwiria.fundamentos.domain.produto.CatalogoProdutos;
+import io.github.archwiria.fundamentos.domain.produto.Produto;
 
 public class Main {
 
