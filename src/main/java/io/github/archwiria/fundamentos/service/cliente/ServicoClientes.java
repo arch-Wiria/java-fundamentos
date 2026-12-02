@@ -1,4 +1,4 @@
-package io.github.archwiria.fundamentos.service;
+package io.github.archwiria.fundamentos.service.cliente;
 
 import java.util.List;
 import java.util.Optional;
@@ -33,6 +33,11 @@ public class ServicoClientes {
 
 		return repositorio.buscarPorId(id);
 
+	}
+
+	public Cliente obterPorId(UUID id) {
+
+		return buscarPorId(id).orElseThrow(() -> new ClienteNaoEncontradoException(id));
 	}
 
 	public Optional<Cliente> buscarPorEmail(String email) {
