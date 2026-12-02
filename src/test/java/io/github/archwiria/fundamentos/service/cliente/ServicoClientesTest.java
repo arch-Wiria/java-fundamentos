@@ -1,4 +1,4 @@
-package io.github.archwiria.fundamentos.service;
+package io.github.archwiria.fundamentos.service.cliente;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertSame;
@@ -15,7 +15,6 @@ import io.github.archwiria.fundamentos.domain.cliente.Cliente;
 import io.github.archwiria.fundamentos.domain.cliente.Email;
 import io.github.archwiria.fundamentos.repository.cliente.RepositorioClientes;
 import io.github.archwiria.fundamentos.repository.cliente.RepositorioClientesEmMemoria;
-import io.github.archwiria.fundamentos.service.ServicoClientes;
 
 class ServicoClientesTest {
 
@@ -113,6 +112,32 @@ class ServicoClientesTest {
 
 		assertEquals(List.of(primeiro, segundo), servico.listarTodos());
 
+	}
+
+	@Test
+	void deveObterClienteException() {
+		Cliente cadastrado = servico.cadastrar("Antonio", "antonio@email.com");
+
+		Cliente encontrado = servico.obterPorId(cadastrado.getId());
+
+		assertSame(cadastrado, encontrado);
+	}
+
+	@Test
+	void deveLancarExcecaoQuandoClienteNaoExistir() {
+
+		UUID idInexistente = UUID.randomUUID();
+
+		ClienteNaoEncontradoException exception = assertThrows(ClienteNaoEncontradoException.class,
+				() -> servico.obterPorId(idInexistente));
+
+		assertEquals("Cliente não encontrado para o identificador: " + idInexistente, exception.getMessage());
+
+	}
+
+	@Test
+	void naoDeveObterClienteComIdNulo() {
+		assertThrows(IllegalArgumentException.class, () -> servico.obterPorId(null));
 	}
 
 }
